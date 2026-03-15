@@ -1,0 +1,27 @@
+name: CustomExplosives
+prefix: CustomExplosives
+main: com.example.customexplosives.CustomExplosives
+version: 1.0
+api-version: 1.21
+author: Brukivka
+description: Плагін із кастомними TNT та предметами
+
+commands:
+  givecustomtnt:
+    description: Видає кастомне TNT
+    usage: /<command> <гравець> <тип> <кількість>
+    permission: customtnt.give
+
+  givecustomitem:
+    description: Видає кастомний предмет (наприклад, кайло 3×3)
+    usage: /<command> <назва>
+    permission: customitem.give
+
+permissions:
+  customtnt.give:
+    description: Дозвіл на видачу TNT
+    default: op
+
+  customitem.give:
+    description: Дозвіл на видачу кастомних предметів
+    default: op
